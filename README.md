@@ -12,6 +12,7 @@ The application uses only the Go standard library and has no runtime service dep
 
 Install Go 1.22 or newer, then from this directory:
 
+
 ```sh
 go run .
 ```
